@@ -8,6 +8,18 @@ A Windows ASCII console racing game written in C with 5-lane endless survival ga
 
 ---
 
+## Screenshots
+
+| Gameplay | Game Over |
+| :---: | :---: |
+| ![Gameplay](screenshots/gameplay.png) | ![Game Over](screenshots/game-over.png) |
+
+| Game Menu | Difficulty Selection |
+| :---: | :---: |
+| ![Game Menu](screenshots/game-menu.png) | ![Difficulty Selection](screenshots/difficulty.png) |
+
+---
+
 ## Features
 
 | Feature | Details |
