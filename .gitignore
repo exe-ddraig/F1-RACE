@@ -1,0 +1,8 @@
+# Runtime user data
+accounts.txt
+games_log.txt
+
+# Compiled binaries and object files
+*.exe
+*.obj
+*.o
